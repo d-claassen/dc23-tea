@@ -2,7 +2,7 @@
 Contributors:      Dennis Claassen
 Tags:              block
 Tested up to:      7.1
-Stable tag:        0.13.0
+Stable tag:        0.14.0
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
